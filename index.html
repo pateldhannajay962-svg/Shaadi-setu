@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShaadiSetu — Apne shehar ke best wedding vendors, ek jagah</title>
+<meta name="description" content="Bhopal, Indore, Gwalior aur Jabalpur ke verified wedding vendors dhoondo — photographers, decorators, caterers, sab ek platform pe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Marck+Script&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#FBF4E7;
+    --ivory-2:#F4EAD8;
+    --wine:#7D1935;
+    --wine-dark:#5C1027;
+    --marigold:#D9A441;
+    --marigold-dark:#B8842E;
+    --bottle:#1D4739;
+    --ink:#2B1810;
+    --ink-soft:#6B584E;
+    --line:#E3D4B8;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:'Poppins',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:600;
+    margin:0;
+    color:var(--wine-dark);
+  }
+  .script{
+    font-family:'Marck Script',cursive;
+    font-weight:400;
+  }
+  a{text-decoration:none;color:inherit;}
+  img,svg{display:block;}
+  ::selection{background:var(--marigold); color:var(--ink);}
+
+  .container{max-width:1120px; margin:0 auto; padding:0 28px;}
+
+  /* ---------- Arch / toran motif (signature element) ---------- */
+  .arch-top{
+    --scallop:26px;
+    -webkit-mask-image: radial-gradient(circle at var(--scallop) var(--scallop), transparent calc(var(--scallop) - 1px), #000 var(--scallop));
+    -webkit-mask-size: calc(var(--scallop) * 2) calc(var(--scallop) * 2);
+    -webkit-mask-repeat: repeat-x;
+    -webkit-mask-position: top left;
+    mask-image: radial-gradient(circle at var(--scallop) var(--scallop), transparent calc(var(--scallop) - 1px), #000 var(--scallop));
+    mask-size: calc(var(--scallop) * 2) calc(var(--scallop) * 2);
+    mask-repeat: repeat-x;
+    mask-position: top left;
+    padding-top:34px;
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,244,231,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px;
+    max-width:1120px; margin:0 auto;
+  }
+  .brand{display:flex; align-items:center; gap:10px;}
+  .brand-name{font-family:'Cormorant Garamond',serif; font-weight:700; font-size:24px; color:var(--wine-dark); letter-spacing:0.01em;}
+  .nav-links{display:flex; align-items:center; gap:30px;}
+  .nav-links a{font-size:14.5px; color:var(--ink-soft); font-weight:500; transition:color .15s ease;}
+  .nav-links a:hover{color:var(--wine);}
+  .nav-cta{
+    background:var(--wine); color:var(--ivory);
+    padding:10px 20px; border-radius:3px; font-size:14px; font-weight:600;
+    transition:background .15s ease;
+  }
+  .nav-cta:hover{background:var(--wine-dark);}
+  @media (max-width:820px){ .nav-links{display:none;} }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    padding:64px 28px 0;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-inner{
+    max-width:1120px; margin:0 auto;
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:50px; align-items:center;
+    padding-bottom:60px;
+  }
+  @media (max-width:900px){ .hero-inner{grid-template-columns:1fr;} }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:12.5px; letter-spacing:0.08em; text-transform:uppercase;
+    color:var(--bottle); font-weight:600;
+    margin-bottom:18px;
+  }
+  .eyebrow::before{content:"✦"; color:var(--marigold);}
+  .hero h1{
+    font-size:clamp(38px,5vw,58px);
+    line-height:1.08;
+    letter-spacing:-0.01em;
+  }
+  .hero h1 em{font-style:normal; color:var(--marigold-dark);}
+  .hero p.sub{
+    font-size:17px; color:var(--ink-soft); line-height:1.65;
+    margin:22px 0 0; max-width:460px;
+  }
+
+  .search-card{
+    margin-top:32px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:20px;
+    box-shadow:0 18px 40px -18px rgba(125,25,53,0.25);
+  }
+  .search-row{display:flex; gap:10px; flex-wrap:wrap;}
+  .search-row select, .search-row input{
+    font-family:'Poppins',sans-serif;
+    font-size:14.5px;
+    padding:13px 14px;
+    border:1px solid var(--line);
+    border-radius:4px;
+    background:var(--ivory);
+    color:var(--ink);
+    outline:none;
+  }
+  .search-row select{flex:1; min-width:140px;}
+  .search-row input{flex:1.4; min-width:160px;}
+  .search-row button{
+    background:var(--wine); color:#fff; border:none;
+    padding:13px 26px; border-radius:4px; font-weight:600; font-size:14.5px;
+    cursor:pointer; transition:background .15s ease;
+    font-family:'Poppins',sans-serif;
+  }
+  .search-row button:hover{background:var(--wine-dark);}
+  .trust-row{
+    display:flex; gap:28px; margin-top:26px; flex-wrap:wrap;
+  }
+  .trust-item{font-size:13px; color:var(--ink-soft);}
+  .trust-item b{display:block; font-family:'Cormorant Garamond',serif; font-size:26px; color:var(--wine-dark); font-weight:700;}
+
+  .hero-visual{
+    position:relative;
+    display:flex; justify-content:center;
+  }
+
+  /* ---------- Marquee strip ---------- */
+  .strip{
+    background:var(--bottle); color:var(--ivory);
+    padding:11px 0; overflow:hidden;
+    font-size:13px; letter-spacing:0.05em;
+  }
+  .strip-track{
+    display:flex; gap:48px; white-space:nowrap;
+    animation:scroll-left 28s linear infinite;
+    width:max-content;
+  }
+  @keyframes scroll-left{ from{transform:translateX(0);} to{transform:translateX(-50%);} }
+  .strip-track span{opacity:0.9;}
+  .strip-track span::after{content:"◆"; margin-left:48px; color:var(--marigold);}
+
+  /* ---------- Sections ---------- */
+  section{padding:80px 0;}
+  .section-head{text-align:center; max-width:600px; margin:0 auto 48px;}
+  .section-head .eyebrow{justify-content:center; width:100%;}
+  .section-head h2{font-size:clamp(28px,3.5vw,38px); line-height:1.15;}
+  .section-head p{color:var(--ink-soft); margin-top:12px; font-size:15.5px; line-height:1.6;}
+
+  /* Categories */
+  .cat-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:18px;
+  }
+  @media (max-width:820px){ .cat-grid{grid-template-columns:repeat(2,1fr);} }
+  .cat-card{
+    background:#fff;
+    border:1px solid var(--line);
+    text-align:center;
+    padding:30px 16px 24px;
+  }
+  .cat-card .icon{font-size:30px; margin-bottom:12px;}
+  .cat-card h3{font-size:17px; font-weight:600; color:var(--ink);}
+  .cat-card p{font-size:12.5px; color:var(--ink-soft); margin-top:6px;}
+
+  /* How it works - real sequence, numbers justified */
+  .steps{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:36px;
+    counter-reset:step;
+  }
+  @media (max-width:820px){ .steps{grid-template-columns:1fr;} }
+  .step{position:relative; padding-left:0;}
+  .step .num{
+    font-family:'Cormorant Garamond',serif;
+    font-size:52px; font-weight:700;
+    color:var(--marigold);
+    line-height:1; margin-bottom:14px;
+  }
+  .step h3{font-size:20px; margin-bottom:8px;}
+  .step p{font-size:14.5px; color:var(--ink-soft); line-height:1.6;}
+
+  /* Cities */
+  .city-strip{
+    background:var(--ivory-2);
+  }
+  .city-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:16px;
+  }
+  @media (max-width:820px){ .city-grid{grid-template-columns:repeat(2,1fr);} }
+  .city-card{
+    background:var(--wine); color:var(--ivory);
+    padding:26px 20px;
+    position:relative;
+    overflow:hidden;
+  }
+  .city-card h3{color:var(--ivory); font-size:22px;}
+  .city-card p{color:#E8C9D2; font-size:12.5px; margin-top:6px;}
+  .city-card.soon{background:transparent; border:1.5px dashed var(--wine); color:var(--wine);}
+  .city-card.soon h3{color:var(--wine);}
+  .city-card.soon p{color:var(--ink-soft);}
+
+  /* For vendors */
+  .vendor-cta{
+    background:var(--bottle);
+    padding:64px 0;
+  }
+  .vendor-inner{
+    display:flex; align-items:center; justify-content:space-between; gap:40px; flex-wrap:wrap;
+  }
+  .vendor-inner h2{color:var(--ivory); font-size:clamp(26px,3vw,34px); max-width:480px;}
+  .vendor-inner p{color:#CFE0D8; margin-top:12px; max-width:440px; font-size:15px; line-height:1.6;}
+  .vendor-btn{
+    background:var(--marigold); color:var(--ink);
+    padding:15px 30px; border-radius:3px; font-weight:600; font-size:15px;
+    white-space:nowrap;
+    transition:background .15s ease;
+  }
+  .vendor-btn:hover{background:#e8b656;}
+
+  footer{
+    background:var(--ink);
+    color:#C9BDB2;
+    padding:50px 0 26px;
+    font-size:13.5px;
+  }
+  .footer-grid{
+    display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:32px;
+    margin-bottom:36px;
+  }
+  @media (max-width:700px){ .footer-grid{grid-template-columns:1fr 1fr;} }
+  .footer-grid h4{color:var(--ivory); font-size:13px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:14px; font-weight:600;}
+  .footer-grid a{display:block; color:#B3A69B; margin-bottom:9px; transition:color .15s ease;}
+  .footer-grid a:hover{color:var(--marigold);}
+  .footer-brand p{color:#9C8F84; line-height:1.6; margin-top:10px; max-width:280px;}
+  .footer-bottom{
+    border-top:1px solid #3a3028;
+    padding-top:20px;
+    display:flex; justify-content:space-between; color:#8A7D72; font-size:12.5px; flex-wrap:wrap; gap:10px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .strip-track{animation:none;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
+        <path d="M3 24C3 14 9 6 17 6C25 6 31 14 31 24" stroke="#7D1935" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M3 24C3 16.5 8 10.5 17 10.5C26 10.5 31 16.5 31 24" stroke="#D9A441" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="17" cy="24" r="2.6" fill="#1D4739"/>
+        <circle cx="9" cy="24" r="2.6" fill="#1D4739"/>
+        <circle cx="25" cy="24" r="2.6" fill="#1D4739"/>
+      </svg>
+      <span class="brand-name">Shaadi<span class="script" style="font-size:26px; color:var(--marigold-dark);">Setu</span></span>
+    </div>
+    <nav class="nav-links">
+      <a href="#categories">Vendors</a>
+      <a href="#how">Kaise Chalta Hai</a>
+      <a href="#cities">Cities</a>
+      <a href="#for-vendors">Apna Business List Karo</a>
+    </nav>
+    <a href="#" class="nav-cta">Free Shuru Karo</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Bhopal · Indore · Gwalior · Jabalpur</div>
+      <h1>Apne shehar ke<br><em>sabse ache</em> shaadi vendors,<br>ek hi jagah.</h1>
+      <p class="sub">Photographer se lekar caterer tak — verified, reviewed aur budget ke hisaab se vendors dhoondo. Bina calls kiye, bina bhatakte hue.</p>
+
+      <div class="search-card">
+        <div class="search-row">
+          <select>
+            <option>Shehar chuno</option>
+            <option>Bhopal</option>
+            <option>Indore</option>
+            <option>Gwalior</option>
+            <option>Jabalpur</option>
+          </select>
+          <select>
+            <option>Vendor type</option>
+            <option>Photographer</option>
+            <option>Caterer</option>
+            <option>Decorator</option>
+            <option>Mehendi Artist</option>
+            <option>Makeup Artist</option>
+            <option>Venue / Banquet</option>
+          </select>
+          <button type="button">Vendors Dhoondo</button>
+        </div>
+      </div>
+
+      <div class="trust-row">
+        <div class="trust-item"><b>640+</b>Verified vendors</div>
+        <div class="trust-item"><b>4</b>Shehar cover</div>
+        <div class="trust-item"><b>0₹</b>Book karne ka charge</div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <svg width="360" height="380" viewBox="0 0 360 380" fill="none">
+        <path d="M20 340C20 200 80 90 180 90C280 90 340 200 340 340" stroke="#D9A441" stroke-width="3" stroke-dasharray="1 14" stroke-linecap="round"/>
+        <path d="M50 340C50 220 100 130 180 130C260 130 310 220 310 340" stroke="#7D1935" stroke-width="2"/>
+        <rect x="42" y="330" width="276" height="14" rx="2" fill="#7D1935"/>
+        <circle cx="180" cy="128" r="10" fill="#D9A441"/>
+        <g>
+          <circle cx="130" cy="200" r="34" fill="#fff" stroke="#E3D4B8" stroke-width="1.5"/>
+          <text x="130" y="207" text-anchor="middle" font-size="26" font-family="Poppins">📷</text>
+        </g>
+        <g>
+          <circle cx="230" cy="180" r="34" fill="#fff" stroke="#E3D4B8" stroke-width="1.5"/>
+          <text x="230" y="187" text-anchor="middle" font-size="26" font-family="Poppins">🎉</text>
+        </g>
+        <g>
+          <circle cx="180" cy="260" r="34" fill="#fff" stroke="#E3D4B8" stroke-width="1.5"/>
+          <text x="180" y="267" text-anchor="middle" font-size="26" font-family="Poppins">🍽️</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-track">
+    <span>Photographers</span><span>Decorators</span><span>Caterers</span><span>Mehendi Artists</span><span>Makeup Artists</span><span>Venues &amp; Banquets</span><span>DJ &amp; Music</span>
+    <span>Photographers</span><span>Decorators</span><span>Caterers</span><span>Mehendi Artists</span><span>Makeup Artists</span><span>Venues &amp; Banquets</span><span>DJ &amp; Music</span>
+  </div>
+</div>
+
+<section id="categories">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Category ke hisaab se dhoondo</div>
+      <h2>Har shaadi ki zaroorat, ek platform</h2>
+      <p>Har category verified aur real reviews ke saath — koi fake profile nahi.</p>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card"><div class="icon">📷</div><h3>Photography</h3><p>120+ studios listed</p></div>
+      <div class="cat-card"><div class="icon">🎊</div><h3>Decoration</h3><p>85+ decorators</p></div>
+      <div class="cat-card"><div class="icon">🍽️</div><h3>Catering</h3><p>95+ caterers</p></div>
+      <div class="cat-card"><div class="icon">💄</div><h3>Makeup Artist</h3><p>70+ artists</p></div>
+      <div class="cat-card"><div class="icon">🌿</div><h3>Mehendi</h3><p>60+ artists</p></div>
+      <div class="cat-card"><div class="icon">🏛️</div><h3>Venue / Banquet</h3><p>110+ venues</p></div>
+      <div class="cat-card"><div class="icon">🎶</div><h3>DJ &amp; Music</h3><p>50+ vendors</p></div>
+      <div class="cat-card"><div class="icon">💌</div><h3>Invitations</h3><p>40+ designers</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background:var(--ivory-2);">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Process</div>
+      <h2>Teen step, aur vendor book</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Shehar aur category chuno</h3>
+        <p>Bhopal me photographer chahiye ya Indore me caterer — search karo aur turant list dekho.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Compare aur reviews padho</h3>
+        <p>Price, portfolio aur genuine customer reviews dekh kar sahi vendor chuno — koi guesswork nahi.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Seedha connect karo</h3>
+        <p>Vendor ko WhatsApp ya call pe seedha connect karo. Booking ka koi extra charge nahi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cities" class="city-strip">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Ab live hai</div>
+      <h2>Apna shehar chuno</h2>
+    </div>
+    <div class="city-grid">
+      <div class="city-card"><h3>Bhopal</h3><p>180+ vendors</p></div>
+      <div class="city-card"><h3>Indore</h3><p>210+ vendors</p></div>
+      <div class="city-card"><h3>Gwalior</h3><p>140+ vendors</p></div>
+      <div class="city-card"><h3>Jabalpur</h3><p>110+ vendors</p></div>
+      <div class="city-card soon"><h3>Ujjain</h3><p>Jald aa raha hai</p></div>
+      <div class="city-card soon"><h3>Jaipur</h3><p>Jald aa raha hai</p></div>
+      <div class="city-card soon"><h3>Lucknow</h3><p>Jald aa raha hai</p></div>
+      <div class="city-card soon"><h3>Raipur</h3><p>Jald aa raha hai</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="for-vendors" class="vendor-cta">
+  <div class="container vendor-inner">
+    <div>
+      <h2>Vendor ho? Apna business free me list karo.</h2>
+      <p>Har mahine hazaron couples apne shehar me vendors dhoondte hain. Profile banao, portfolio dikhao, aur seedha inquiries pao — koi commission nahi.</p>
+    </div>
+    <a href="#" class="vendor-btn">Vendor Profile Banao →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name" style="color:var(--ivory);">Shaadi<span class="script" style="color:var(--marigold);">Setu</span></span>
+        <p>Tier-2 aur tier-3 sheharon ke couples ko unke shehar ke best wedding vendors se jodta hai.</p>
+      </div>
+      <div>
+        <h4>Vendors</h4>
+        <a href="#">Photography</a>
+        <a href="#">Catering</a>
+        <a href="#">Decoration</a>
+        <a href="#">Venues</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">Hamare baare me</a>
+        <a href="#">Contact</a>
+        <a href="#">Careers</a>
+      </div>
+      <div>
+        <h4>Vendors ke liye</h4>
+        <a href="#">Free listing</a>
+        <a href="#">Success stories</a>
+        <a href="#">Help center</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ShaadiSetu. Sab rights reserved.</span>
+      <span>Made with ♥ for Tier-2 India</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
